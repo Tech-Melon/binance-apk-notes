@@ -20,6 +20,7 @@
 | 3.22.4 | `币安 3.22.4.apk`（Play base，上一版 3.22.3 也是 Play base） | 巴西合约迁 ADGM + 美股费用冻提现 + 聊天室警告 | [versions/3.22.4](versions/3.22.4/README.md) · [对照](compare/3.22.3-3.22.4.md) |
 | 3.23.3 | `BNApp64.apk`（universal，3.20.6 后第一份完整包） | 美股期权本地化上线 + 港股行情实打 + TradFi 永续/Pre-IPO + bStocks 代币化 + WalletConnect | [versions/3.23.3](versions/3.23.3/README.md) · [对照](compare/3.22.4-3.23.3.md) |
 | 3.23.5 | `BNApp64.apk`（universal，上一版 3.23.3 也是 universal） | bStock 跨市场 XOR 订单簿 + 股息率 + 链上提现限额 | [versions/3.23.5](versions/3.23.5/README.md) · [对照](compare/3.23.3-3.23.5.md) |
+| 3.24.1 | `BNApp64 (1).apk`（universal，上一版 3.23.5 也是 universal） | TradFi 理财篮子/双币 + 港股 bStocks/股息榜/OTC + C2C 资金账户迁移 + 追价限价 + Meme 模式 | [versions/3.24.1](versions/3.24.1/README.md) · [对照](compare/3.23.5-3.24.1.md) |
 
 ## 每版里有什么
 
